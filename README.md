@@ -2,7 +2,7 @@
 
 A 32-bit single-cycle RISC-V processor written from scratch in Verilog. Every module was verified on its own with a self-checking testbench, and the complete core runs hand-assembled RISC-V machine code programs in simulation.
 
-![Waveform of the CPU running the test program](docs/waveform.png)
+![Waveform of the CPU running the test program](docs/waveform.png.jpg)
 
 ## Supported instructions
 
