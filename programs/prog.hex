@@ -1,0 +1,15 @@
+00500093  // 0:  addi x1, x0, 5
+00C00113  // 4:  addi x2, x0, 12
+401101B3  // 8:  sub  x3, x2, x1
+0020F233  // 12: and  x4, x1, x2
+0020E2B3  // 16: or   x5, x1, x2
+0020A333  // 20: slt  x6, x1, x2
+00302423  // 24: sw   x3, 8(x0)
+00802383  // 28: lw   x7, 8(x0)
+00718463  // 32: beq  x3, x7, 8
+06300413  // 36: addi x8, x0, 99   (should be skipped)
+008004EF  // 40: jal  x9, 8
+06300513  // 44: addi x10, x0, 99  (should be skipped)
+00208463  // 48: beq  x1, x2, 8    (not taken)
+00100593  // 52: addi x11, x0, 1
+00000063  // 56: beq  x0, x0, 0    (loop forever)
